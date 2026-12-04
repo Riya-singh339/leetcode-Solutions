@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2409-count-days-spent-together](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/2409-count-days-spent-together) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Depth-First Search
 |  |
 | ------- |
