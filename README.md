@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [1992-find-all-groups-of-farmland](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [1254-number-of-closed-islands](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Divide and Conquer
 |  |
@@ -191,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
@@ -198,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/Riya-singh339/leetcode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Design
 |  |
 | ------- |
